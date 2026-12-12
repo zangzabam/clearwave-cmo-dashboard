@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T12:06:57.416Z",
+  "generated_at": "2026-12-12T12:07:15.482Z",
   "overview": {
     "metrics": {
       "ltgp_cac": "2.3x",
@@ -77,8 +77,8 @@
       },
       {
         "name": "Morning Brief",
-        "last_run": "—",
-        "status": "Watch"
+        "last_run": "2026-12-12",
+        "status": "Good"
       },
       {
         "name": "Approval Watcher",
@@ -3323,8 +3323,29 @@
   },
   "approvals": {
     "date": "2026-12-12",
-    "items": [],
-    "decisions": {}
+    "items": [
+      {
+        "id": "email_2026-12-12_c1",
+        "type": "email_proposal",
+        "title": "Email Campaign · : Referral Push (30-60 Day Post-Install)",
+        "preview": "**Audience:** Referral push candidates (30-60 days post-install, satisfied). **30 members**\nWhy this first: smallest, warmest, highest-intent segment. These people just spent money, the water change is fresh and noticeable, and the referral cash is the single clearest conversion event you have. Broadcast campaigns to the full 3,799 list are cratering (0.4-0.5% open, near-zero click), which strongly suggests deliverability/fatigue damage. A tiny targeted send to recent happy customers is the way to rebuild engagement signals AND book revenue.\n### Subject lines (60 char max)\n- Primary: `Your water's dialed in. Here's how to earn $500.` (specific)\n- Alt 1 (curiosity): `The thing most people forget 30 days after install`\n- Alt 2 (pain): `Know someone stuck with bad water?`\n- Alt 3 (authority): `Why our best clients send us their neighbors`\n- Alt 4 (specific): `$500 per referral. $50 just for the intro.`\n### Preview text (90 char max)\n`No review needed. Just an intro. We handle the rest, and you get paid when it closes.`\n### Body\nHi [First Name],\nIt's been about a month since we installed your ClearWave system, and by now the difference in your water has probably stopped being a novelty and started being normal. That's the goal.\nQuick ask while it's fresh: if you know someone fighting bad water, send them our way. Here's how it works.\n- They book a free water assessment and it closes: you get $500 cash.\n- They book the assessment but don't move forward: you still get a $50 gift card.\nReferrals stack through the year too. Numbers 6 through 9 are $750 each, and 10 or more is $1,000 each.\nJust reply with a name and the best way to reach them, or forward this email straight to them. We take it from there.\nJustin\nCEO / ClearWave\n### Send timing\n**Tuesday, 10:00 AM ET.** Mid-morning Tuesday is the reliable B2C open window, and a warm 30-person segment won't be subject to the same throttling as a bulk blast.\n### Expected performance\n- **Open: 55-65%.** Your list average is 42.3% on cold bulk sends; this is a hand-raised, recently-serviced, name-recognized audience. Expect well above average.\n- **Click/reply: 12-20%.** The ask is a reply, not a click, so track replies as the real conversion. Your bulk click rate (0.27%) is irrelevant here because this is a reply-driven CTA to warm contacts.\n- **Conversion: 2-5 intros, 1-2 likely to close.** At $500 each that's $500-$1,000 in referral payout against potentially $8k+ install revenue per close. Strong ROI.\n### Source justification\nDraws from the **Referral push candidates (30-60 day)** Jobber trigger and the **Referral Bonus Structure** (exact $500 / $750 / $1,000 / $50 figures). Avoids Rule 3 (no review ask) by using the ReviewHarvest-safe referral angle. Uses the Rule 3a exact phrase \"free water assessment.\" Note: every system in this segment is a legacy name (e.g., \"30C + Ironmax,\" \"FerroMax 12\\\"\"), so per Rule 2 I used the tenure line instead of naming the unit.\n---"
+      },
+      {
+        "id": "email_2026-12-12_c2",
+        "type": "email_proposal",
+        "title": "Email Campaign · : Concierge \"Is It Worth It?\" Upsell",
+        "preview": "**Audience:** Concierge upsell candidates (13-24 months post-install, not on Concierge). **100 members**\nWhy this second: 100 contacts, all past their year-1 service (so Rule 1 is cleared automatically), and this is recurring-revenue ($99/mo) rather than one-time. The \"here's the math\" framing matches your non-pushy Concierge voice note and gives a genuine reason to open.\n### Subject lines (60 char max)\n- Primary: `The question we get at year 1.5` (curiosity)\n- Alt 1 (specific): `Is Concierge worth $99/mo for you? The math.`\n- Alt 2 (pain): `When your water system needs a filter swap, then what?`\n- Alt 3 (authority): `What we cover so you never think about it`\n- Alt 4 (curiosity): `You've had your system over a year. One thing to check.`\n### Preview text (90 char max)\n`No pressure. Just the honest breakdown of when Concierge pays off and when it doesn't.`\n### Body\nHi [First Name],\nIt's been over a year since we installed your water system, which means you've been through your first annual service and you know how we work.\nHere's the question we get most around this point: \"Is the Concierge thing actually worth it for me?\" Fair question. Here's the honest math.\nConcierge is $99/mo and covers:\n- Your annual service, done for you\n- Filter swaps when they're due\n- Priority phone support (you skip the queue)\n- Parts coverage on your standard install components\nIf you'd rather handle things pay-as-you-go, that's genuinely fine. Concierge makes the most sense if you'd rather never think about maintenance timing again and want the parts covered.\nWant me to pull up your specific system and tell you whether it pencils out? Just reply \"math\" and I'll send your numbers.\nJustin\nCEO / ClearWave\n### Send timing\n**Thursday, 11:00 AM ET.** Spacing it two days after the referral send avoids over-mailing, and this is a more considered decision, so later in the week works.\n### Expected performance\n- **Open: 40-50%.** Warm, known contacts past year-1; the curiosity subject should hold near your list average or slightly above.\n- **Click/reply: 5-10%.** The \"reply math\" micro-commitment is lower friction than a link and gives you a qualified conversation.\n- **Conversion: 3-8 Concierge signups.** At $99/mo that's roughly $3,500-$9,500 in annualized recurring revenue from one email.\n### Source justification\nDraws from the **Concierge upsell candidates** Jobber trigger and the **Concierge Upsell Context** block (exact $99/mo, inclusions, and the \"year 1.5, here's the math\" framing). Clears Rule 1 because the segment is pre-filtered to 13-24 months. All five sampled systems are legacy names or \"(not specified),\" so per Rule 2 I used the tenure line and \"your water system\" / \"your ClearWave system\" rather than printing any legacy name.\n---\n**One flag for you:** your bulk-list health is the real emergency. The 0.4-0.5% opens on recent full-list blasts (vs. 42.3% average) signal either deliverability damage or severe list fatigue. I deliberately proposed two small, warm, targeted sends this week instead of anything list-wide. Before you touch the 1,000 cold leads or the full 3,799, I'd recommend a sender-reputation check first, or you'll burn the re-engagement attempt. Want me to draft that cold re-engagement campaign next, gated behind a deliverability check?\n\n---\n\n*Generated by the Email Sub-Agent · idea sourcing per IDEA_SOURCING.md · sign-off rule: \"Justin / CEO / ClearWave\" two-line, no em dash prefix.*"
+      }
+    ],
+    "decisions": {
+      "email_2026-12-12_c1": {
+        "decision": "pending"
+      },
+      "email_2026-12-12_c2": {
+        "decision": "pending"
+      }
+    },
+    "last_brief_sent": "2026-12-12T12:06:57.738Z"
   },
   "approval_github": {
     "repo": "zangzabam/clearwave-approvals-state",
