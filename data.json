@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T12:00:53.614Z",
+  "generated_at": "2026-12-21T13:00:32.373Z",
   "overview": {
     "metrics": {
       "ltgp_cac": "2.3x",
@@ -57,7 +57,7 @@
       },
       {
         "name": "Funnel Diagnostics",
-        "last_run": "2026-12-14",
+        "last_run": "2026-12-21",
         "status": "Good"
       },
       {
@@ -548,15 +548,6 @@
     },
     "funnel_series": [
       {
-        "week": "2026-09-28",
-        "requests": 182,
-        "quotes_sent": 46,
-        "quotes_approved": 12,
-        "jobs_created": 77,
-        "invoiced_dollars": 62888.83999999999,
-        "paid_dollars": 48645.799999999996
-      },
-      {
         "week": "2026-10-05",
         "requests": 183,
         "quotes_sent": 48,
@@ -654,36 +645,45 @@
         "jobs_created": 71,
         "invoiced_dollars": 110452.92,
         "paid_dollars": 81416.23
+      },
+      {
+        "week": "2026-12-21",
+        "requests": 107,
+        "quotes_sent": 47,
+        "quotes_approved": 10,
+        "jobs_created": 67,
+        "invoiced_dollars": 118053.94999999998,
+        "paid_dollars": 86221.77
       }
     ],
     "funnel_latest": {
       "current": {
-        "start": "2026-11-16",
-        "end": "2026-12-14",
-        "requests_total": 138,
-        "requests_scheduled": 9,
-        "requests_completed": 30,
-        "quotes_sent": 52,
-        "quotes_approved": 12,
-        "jobs_created": 71,
-        "jobs_invoiced": 12,
-        "invoices_paid": 69,
-        "invoiced_dollars": 110452.92,
-        "paid_dollars": 81416.23
+        "start": "2026-11-23",
+        "end": "2026-12-21",
+        "requests_total": 107,
+        "requests_scheduled": 2,
+        "requests_completed": 26,
+        "quotes_sent": 47,
+        "quotes_approved": 10,
+        "jobs_created": 67,
+        "jobs_invoiced": 9,
+        "invoices_paid": 67,
+        "invoiced_dollars": 118053.94999999998,
+        "paid_dollars": 86221.77
       },
       "prior": {
-        "start": "2026-10-19",
-        "end": "2026-11-16",
-        "requests_total": 128,
+        "start": "2026-10-26",
+        "end": "2026-11-23",
+        "requests_total": 129,
         "requests_scheduled": 0,
-        "requests_completed": 29,
-        "quotes_sent": 41,
-        "quotes_approved": 17,
-        "jobs_created": 75,
+        "requests_completed": 22,
+        "quotes_sent": 42,
+        "quotes_approved": 20,
+        "jobs_created": 76,
         "jobs_invoiced": 31,
-        "invoices_paid": 53,
-        "invoiced_dollars": 138615.02,
-        "paid_dollars": 95751.63
+        "invoices_paid": 64,
+        "invoiced_dollars": 99518.42,
+        "paid_dollars": 69117.17
       }
     },
     "product_mix": [
@@ -920,7 +920,7 @@
       "investor_metrics": "2026-12",
       "ttm_pnl": "2026-07-13",
       "monthly_revenue": "2026-07-13",
-      "funnel": "2026-12-14",
+      "funnel": "2026-12-21",
       "product_mix": "2026-07-13",
       "geo_mix": "2026-07-13"
     }
@@ -3164,35 +3164,35 @@
     "concepts_md": "# Creative Studio Brief · 2026-12-21\n\n## Meta Ads (Reels + Stories)\n\n### Concept M1 · \"Your Tap Just Got a Legal Limit\"\n- **Hook (first 3 sec):** \"The government just put a legal limit on your tap water for the first time ever — here's what that actually means for your house.\"\n- **Body:** New federal PFAS limits are now live, and they hit city water and well water differently. Most folks in Virginia, DC, and Maryland don't know which rules even apply to their home. I'll break it down plain — then test your water free so you know your real number.\n- **Visual direction:** Greenscreen with Justin over a clean news-style graphic showing \"FEDERAL PFAS LIMIT — NOW LIVE.\" Cut to a split screen: city tap vs. well pump. End on a before/after glass pour.\n- **CTA:** \"Book your free water test\" → /free-water-test\n- **Audience:** Homeowners, 30-60, VA/DC/MD, owns home, hh income $90K+, interest: home improvement, parenting, health & wellness.\n- **Suggested daily budget:** $35\n- **KPI:** CPL (cost per booked test)\n- **Why this beats Kinetico:** They lead with a product spec; we lead with the news story every homeowner is already scared about — then route to the same free test.\n\n### Concept M2 · \"What's Your Zip Code's Water Grade?\"\n- **Hook (first 3 sec):** \"A town just got a big fat D on its water report card. Want to know your zip code's grade?\"\n- **Body:** Media is grading local water out loud now — and most people have no idea where their street ranks. I'm a Navy vet and I own this shop, so when I test your water, I'm the guy who shows up. Drop me your zip and I'll tell you what you're actually drinking.\n- **Visual direction:** Justin in truck/field, handheld, pointing at a mock \"REPORT CARD\" overlay with letter grades. Quick on-site test strip color-change shot. Local VA/MD landmark in background for geo-trust.\n- **CTA:** \"Get your free home water test\" → /free-water-test\n- **Audience:** Homeowners, 28-55, VA/DC/MD (tight zip radius targeting), owns home, interest: local news, home improvement, families.\n- **Suggested daily budget:** $30\n- **KPI:** CTR + comment rate (zip comments = retarget pool)\n- **Why this beats Hampton Roads Water Services:** They've been static two weeks on generic \"Made in USA\" trust; we go hyper-local and name a real owner who shows up.\n\n### Concept M3 · \"The Family Angle\" (Premium register)\n- **Hook (first 3 sec):** \"If you have kids at home, the water coming out of your tap deserves a closer look.\"\n- **Body:** New health research is reframing these contaminants as a body problem, not just a water problem. Your family deserves exceptional water — engineered, tested, and curated to your home. We start with a free in-home assessment, then design around what your water actually needs.\n- **Visual direction:** Slow, cinematic. Soft morning light, child filling a glass, parent's hand. Cut to a refined SOVEREIGN / MERIDIAN DIAMOND EDITION system install, minimal captions. Quiet, premium feel — no hype.\n- **CTA:** \"Request your water assessment\" → /water-assessment\n- **Audience:** Homeowners, 35-60, VA/DC/MD, hh income $130K+, interest: luxury home, interior design, wellness, parents of young kids.\n- **Suggested daily budget:** $40\n- **KPI:** View-thru rate + CPL\n- **Why this beats EcoWater:** Their \"guide to good water\" is generic; we pair real health news with a premium, curated design story they don't offer.\n\n## Google Ads (Responsive Search + Display)\n\n### Concept G1 · PFAS / Federal Limit Search\n- **15 headlines (30 char max each):**\n  1. New PFAS Limits In VA/DC/MD\n  2. Free In-Home Water Test\n  3. Is Your Tap Over The Limit?\n  4. PFAS Water Testing Near You\n  5. Know Your Water's Real Number\n  6. City Or Well? Rules Differ\n  7. Veteran-Owned, Owner On Site\n  8. Water Testing You Can Trust\n  9. Book A Free Water Test Today\n  10. Clean Water For Your Family\n  11. Serving VA, DC & Maryland\n  12. Federal PFAS Rule Explained\n  13. Test First, Then Decide\n  14. Precision Water Filtration\n  15. Local Water Experts You Meet\n- **4 descriptions (90 char max each):**\n  1. New federal PFAS limits are live. Find out what's in your water with a free in-home test.\n  2. Veteran-owned, owner-operated across VA, DC & Maryland. We test first, then build your plan.\n  3. City and well water follow different rules. We'll tell you which applies to your home.\n  4. Engineered, precise filtration designed around your water. Start with a free assessment.\n- **Sitelink suggestions (4):** Free Water Test | Financing Options | Service Plans | Our Products\n- **Audience / keyword theme:** \"PFAS water test VA\", \"water testing near me\", \"federal PFAS limit well water\", \"is my tap water safe Virginia\"\n- **Suggested daily budget:** $30\n- **KPI:** CPL + Quality Score\n\n### Concept G2 · Well Water Northern Virginia Search\n- **15 headlines (30 char max each):**\n  1. Well Water Testing In VA\n  2. Well Water? New Rules Apply\n  3. Free In-Home Well Water Test\n  4. Iron, Odor & PFAS Solved\n  5. Well Water Filtration Experts\n  6. CLEARWAVE FERRO For Wells\n  7. Veteran-Owned Water Pros\n  8. Serving Rural VA & Maryland\n  9. Clean Well Water, Done Right\n  10. Test Your Well Free Today\n  11. POSEIDON Well Water Systems\n  12. Owner Shows Up, Not A Rep\n  13. Engineered For Well Water\n  14. Know What's In Your Well\n  15. Book Your Free Well Test\n- **4 descriptions (90 char max each):**\n  1. New federal guidance treats well water differently. Find out what's really in your well.\n  2. Iron, sulfur smell, hardness or PFAS — we test first, then engineer the right fix.\n  3. Veteran-owned and owner-operated across rural VA and Maryland. Free in-home well test.\n  4. CLEARWAVE FERRO and POSEIDON systems, crafted for well water. Start free today.\n- **Sitelink suggestions (4):** Free Well Test | Well Water Systems | Financing Options | Service Plans\n- **Audience / keyword theme:** \"well water treatment Virginia\", \"well water iron removal\", \"well water softener Northern Virginia\", \"well water smells like sulfur\"\n- **Suggested daily budget:** $30\n- **KPI:** CPC + CPL\n\n### Concept G3 · Efficiency / Low-Waste Display (counter Kinetico)\n- **15 headlines (30 char max each):**\n  1. Pure Water, Less Waste\n  2. Water Built To Last\n  3. Lower Cost Per Gallon\n  4. Engineered For Efficiency\n  5. Precision Water Filtration\n  6. Free In-Home Water Test\n  7. Veteran-Owned In VA/DC/MD\n  8. Clean Water, Designed Right\n  9. Smarter Water For Your Home\n  10. Refined Whole-Home Systems\n  11. Test First, Then Decide\n  12. Water Curated To Your Home\n  13. Meet The Owner, Not A Rep\n  14. Exceptional Water, Engineered\n  15. Start With A Free Test\n- **4 descriptions (90 char max each):**\n  1. Efficient, engineered filtration that wastes less water and lowers cost per gallon.\n  2. Precision whole-home systems designed around your water. Start with a free in-home test.\n  3. Veteran-owned across VA, DC & Maryland. We test first, then build what fits your home.\n  4. Pure water, crafted to last. Request your free water assessment today.\n- **Sitelink suggestions (4):** Free Water Test | Our Products | Financing Options | Service Plans\n- **Audience / keyword theme:** In-market \"water treatment,\" \"reverse osmosis systems,\" affinity: home improvement, eco-conscious homeowners; retarget site visitors\n- **Suggested daily budget:** $25\n- **KPI:** CPC + view-thru conversions\n\n## Creative testing plan\n- Test M1 vs M2 first 7 days, kill loser, scale winner (both ride the PFAS/report-card news wave — react fast while it's hot).\n- M3 runs as a separate premium line item, evaluated at day 10 on CPL for higher-income audience.\n- G1-G3 run simultaneously, low daily budgets, evaluate at day 14 on CPL + Quality Score.\n- **Total weekly creative budget recommendation:** ~$1,330/wk (Meta $735 + Google $595)\n\n## Hand-off note for the agency (Matyx)\nPush **M1 and G1 live first and fast** — the federal PFAS limits are a 48-hour news hook and this is the biggest wave of the week, so speed matters more than polish on these two. From Justin we need a quick 30-45 sec greenscreen clip explaining the new PFAS limits (city vs. well), plus a 15-sec zip-code \"report card\" clip for M2, and one cinematic family/install b-roll pass for the premium M3 (soft light, SOVEREIGN or MERIDIAN DIAMOND EDITION system, child-filling-glass shot). Launch Google G1 and G2 same day since the search intent spikes with the news; hold G3 as the always-on counter to Kinetico's efficiency story. Note: no review CTAs anywhere (ReviewHarvest owns those), and keep all product names on the 2026 luxury list only.\n\n**Strongest concept: M1 — it hijacks the exact federal-PFAS fear everyone's hearing about this week and funnels it straight into the free water test, beating the national players at their own \"test-first\" game.**"
   },
   "funnel_diagnostics": {
-    "brief_md": "# Funnel Diagnostics · 2026-12-14\n\n## TL;DR (1 sentence)\nRequest → Quote is the real leak — 86 of 138 leads (62%) never get a quote, and that's the single biggest GP bleed this period despite Jobber numbers looking noisy at other stages.\n\n## Stage-by-stage breakdown\n| Stage | Count | % of top | % of prev | vs prior 28d | Status |\n|---|---:|---:|---:|---:|---|\n| Requests created | 138 | 100% | — | +8% | ✅ Healthy intake |\n| Quotes sent | 52 | 37.7% | 37.7% | +27% | ⚠️ Low conversion, improving |\n| Quotes approved | 12 | 8.7% | 23.1% | — | 🚨 Weak close |\n| Jobs created | 71 | 51.4% | 136.5% | -5% | ⚠️ Data integrity issue |\n| Jobs invoiced | 12 | 8.7% | 16.9% | -20% $ | 🚨 Billing lag |\n| Invoices paid | 69 | — | 575% | — | ⚠️ Count mismatch |\n\n*Note: Jobs (71) > Quotes (52) and Paid (69) > Invoiced (12) means stages aren't tracking to the same cohort. The 28-day snapshot is mixing jobs/invoices from older requests. Flag below.*\n\n## 🚨 Leakiest stage\n**Stage:** Request → Quote\n**Drop:** 100% → 37.7% (86 leads never quoted)\n**Estimated GP left on table this period:** If even half those 86 unquoted leads were quote-worthy and closed at your current 23% rate: 43 × 0.23 = ~10 jobs × $11K × 51.9% = **~$57K GP** unrealized.\n\nWhy this over the uglier-looking Quote→Approved (23.1%): approval rate is a *close* problem on firming new-tier pricing — expected and partially fixable with sales motion. But 62% of qualified appointments getting zero quote is pure volume loss at the top, where you already pay to acquire. Fix the bigger, cheaper leak first.\n\n## 🔧 Top 3 fixes (ranked by ROI)\n1. **Audit the 86 unquoted Requests — triage junk vs. real, then force same-day quote SLA on reals** — Owner: Michelle — Expected lift: +12–18% Request→Quote — Time: 2 days (audit) + standing SLA\n2. **Build a quote template per tier (Meridian→Legacy) so reps quote in <15 min instead of stalling** — Owner: Matyx — Expected lift: +8% quote throughput — Time: 3 days\n3. **Fix Jobber stage tracking — jobs/invoices/paid aren't cohort-aligned, so \"Job→Invoiced 16.9%\" is likely a reporting artifact, not a real leak** — Owner: Devon — Expected lift: 0% direct, but unblocks accurate diagnosis — Time: 1 day\n\n## 🔍 Next week — pull this data\n- **Disposition on the 86 unquoted Requests**: how many are spam/duplicate/out-of-area vs. genuinely un-worked? This determines whether 37.7% is a real leak or an intake-quality problem.\n- Cohort-locked funnel (same requests tracked through invoice) to kill the >100% conversion artifacts.\n- Approval rate split by tier — is the 23.1% close rate concentrated in the new premium tiers?\n\n## Trend vs prior 4 weeks\nIntake is up (+8%) and quotes sent are up strongly (+27%), so the top of funnel is healthy and improving. The concern is dollars: invoiced revenue dropped -20% ($138.6K → $110.5K) while job count only dropped -5%, meaning **average invoice value fell** — smaller tickets or more partial billing. That's a mix/pricing signal worth watching, not yet a crisis.\n\n**Most important action this week:** Have Michelle triage the 86 unquoted Requests by Wednesday — until we know how many are real, we can't tell if we're leaking $57K or just filtering spam.",
+    "brief_md": "# Funnel Diagnostics · 2026-12-21\n\n## TL;DR (1 sentence)\nYour qualified-appointment and invoicing stages are both structurally broken, but **Request → Scheduled at 1.9%** is the single biggest leak — you're sitting on 107 leads and booking almost none of them.\n\n## Stage-by-stage breakdown\n| Stage | Count | % of top | % of prev | vs prior 28d | Status |\n|---|---:|---:|---:|---:|---|\n| Requests created | 107 | 100% | — | -17% | ⚠️ Volume down |\n| Requests scheduled | 2 | 1.9% | 1.9% | n/a | 🚨 Broken |\n| Requests completed | 26 | 24.3% | 1300% | n/a | ⚠️ Data noise |\n| Quotes sent | 47 | 43.9% | 180.8% | +12% | ✅ Healthy |\n| Quotes approved | 10 | 9.3% | 21.3% | n/a | ⚠️ Soft |\n| Jobs created | 67 | 62.6% | 142.6% | -12% | ⚠️ Data mismatch |\n| Jobs invoiced | 9 | 8.4% | 13.4% | n/a | 🚨 Broken |\n| Invoices paid | 67 | — | 744% | n/a | ⚠️ Data noise |\n\n**Note:** Several of these numbers don't reconcile (Jobs > Quotes, Invoices paid > Invoiced, Completed > Scheduled). More on that below — but the two *real* leaks are clear.\n\n## 🚨 Leakiest stage\n**Stage:** Requests created → Requests scheduled\n**Drop:** 100% → 1.9% (only 2 of 107 leads booked an appointment)\n**Estimated GP left on table this period:** \n\nConservative recovery math — if even a 20% booking rate is achievable (industry-normal for inbound water leads), that's ~21 appointments vs. 2 booked = **19 missed appointments**. At historical Quote→Approved of ~21% that's ~4 incremental jobs:\n- 4 jobs × $11K × 51.9% margin = **~$22,836 GP left on table this period**\n\nEven recovering half that is a $11K/month swing. This is the highest-leverage number on the page.\n\n## 🔧 Top 3 fixes (ranked by ROI)\n\n1. **Fix the Request → Scheduled collapse (speed-to-lead + booking flow)** — Owner: Michelle — Expected lift: +15–20pts booking rate — Time: 2–3 days\n   105 leads landed and went nowhere. Audit whether CallRail/HighLevel forms are auto-routing to a scheduler, or dying in a queue. Install a <5-min speed-to-lead SLA with same-day call attempt + online self-booking link. This is almost certainly a process/automation break, not a demand problem.\n\n2. **Audit funnel data integrity before trusting any downstream number** — Owner: Devon — Expected lift: n/a (unblocks decisions) — Time: 1 day\n   Jobs (67) > Quotes (47), Invoices paid (67) > Jobs invoiced (9), Completed (26) > Scheduled (2). These are impossible in a clean funnel — you've got cross-period bleed or stage mapping errors in Jobber. Until this is clean, the invoicing \"leak\" may be partly phantom. Fix this first so fix #3 is aimed correctly.\n\n3. **Close the Jobs → Invoiced gap** — Owner: Matyx — Expected lift: +10–15pts invoiced rate — Time: 3–5 days\n   Even allowing for data noise, 13.4% jobs-invoiced is low given $118K invoiced on a $11K ticket. Work is getting done but billing lags. Implement a \"job complete = invoice within 48h\" rule. Cash is sitting in WIP.\n\n## 🔍 Next week — pull this data\n- **Lead-to-first-contact time** (median minutes) from CallRail/HighLevel — proves/disproves the speed-to-lead theory\n- **Clean period-locked funnel** with no cross-period carryover (Devon) — the current counts are internally contradictory\n- **Reason codes on unscheduled Requests** — spam/duplicate vs. real lost demand (are 105 real or is half junk form fills?)\n\n## Trend vs prior 4 weeks\nLead volume is down 17% and jobs down 12%, but quotes are up 12% and invoiced dollars are up 19% ($99.5K → $118K) — so you're doing *more revenue on fewer leads*, which means ticket quality is rising (new tiers working). The worry isn't revenue direction; it's that the booking and invoicing stages are so leaky that you can't tell if this is skill or luck. The data reconciliation problem makes the trend partially unreadable.\n\n---\n\n**The single most important action this week:** Have Michelle pull the lead-to-first-contact time and fix the Request → Scheduled routing — 105 leads evaporated and that's a six-figure annual GP leak hiding in plain sight.",
     "funnel": {
       "current": {
-        "start": "2026-11-16",
-        "end": "2026-12-14",
-        "requests_total": 138,
-        "requests_scheduled": 9,
-        "requests_completed": 30,
-        "quotes_sent": 52,
-        "quotes_approved": 12,
-        "jobs_created": 71,
-        "jobs_invoiced": 12,
-        "invoices_paid": 69,
-        "invoiced_dollars": 110452.92,
-        "paid_dollars": 81416.23
+        "start": "2026-11-23",
+        "end": "2026-12-21",
+        "requests_total": 107,
+        "requests_scheduled": 2,
+        "requests_completed": 26,
+        "quotes_sent": 47,
+        "quotes_approved": 10,
+        "jobs_created": 67,
+        "jobs_invoiced": 9,
+        "invoices_paid": 67,
+        "invoiced_dollars": 118053.94999999998,
+        "paid_dollars": 86221.77
       },
       "prior": {
-        "start": "2026-10-19",
-        "end": "2026-11-16",
-        "requests_total": 128,
+        "start": "2026-10-26",
+        "end": "2026-11-23",
+        "requests_total": 129,
         "requests_scheduled": 0,
-        "requests_completed": 29,
-        "quotes_sent": 41,
-        "quotes_approved": 17,
-        "jobs_created": 75,
+        "requests_completed": 22,
+        "quotes_sent": 42,
+        "quotes_approved": 20,
+        "jobs_created": 76,
         "jobs_invoiced": 31,
-        "invoices_paid": 53,
-        "invoiced_dollars": 138615.02,
-        "paid_dollars": 95751.63
+        "invoices_paid": 64,
+        "invoiced_dollars": 99518.42,
+        "paid_dollars": 69117.17
       }
     }
   },
