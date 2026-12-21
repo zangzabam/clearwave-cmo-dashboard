@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T18:00:00.583Z",
+  "generated_at": "2026-12-21T00:00:05.420Z",
   "overview": {
     "metrics": {
       "ltgp_cac": "2.3x",
@@ -77,8 +77,8 @@
       },
       {
         "name": "Morning Brief",
-        "last_run": "2026-12-20",
-        "status": "Good"
+        "last_run": "—",
+        "status": "Watch"
       },
       {
         "name": "Approval Watcher",
@@ -368,8 +368,8 @@
           "invoices": 7
         }
       ],
-      "through": "2026-12-20",
-      "projected_full_year": 661382.7323446326,
+      "through": "2026-12-21",
+      "projected_full_year": 659519.6823943661,
       "prior_year_same_period": 440850.78,
       "prior_year_same_period_note": "prior-year data starts 2025-07",
       "milestone_1m_pct": 64.14506499999999
@@ -3322,30 +3322,9 @@
     }
   },
   "approvals": {
-    "date": "2026-12-20",
-    "items": [
-      {
-        "id": "email_2026-12-20_c1",
-        "type": "email_proposal",
-        "title": "Email Campaign · : Concierge \"Year 1.5 Math\" Campaign",
-        "preview": "**Why this first:** 100 candidates, all past year-1 service (they trust the service experience). This is your single largest qualified, trust-warm list. It's a recurring-revenue play ($99/mo), not a one-off. Nobody in this segment violates the 12-month floor (pre-filtered to 13-24 mo).\n### 1. Audience\n**Concierge Upsell Candidates**. 100 members (13-24 months post-install, not on Concierge)\n### 2. Subject line (+ alternates)\n- **Primary (curiosity):** The question everyone asks at the 1.5 year mark\n- Alt (specific): Is $99/mo Concierge actually worth it? Here's the math\n- Alt (pain): Tired of remembering filter swaps yourself?\n- Alt (authority): What we tell clients who ask about Concierge\n- Alt (curiosity): A fair question about year two of your water system\n### 3. Preview text\nNot a pitch. Just the honest math so you can decide for yourself.\n### 4. Email body\n> Hi [First Name],\n>\n> It's been a little over a year since we installed your water system, and you've had your first annual service done. So you've seen how we work.\n>\n> There's one question we get a lot right around this point: \"Is this Concierge thing actually worth it for me?\"\n>\n> Fair question. Here's the honest math.\n>\n> Concierge is $99/mo. For that you get:\n>\n> - Your annual service, handled automatically\n> - Filter swaps included (no remembering, no reordering)\n> - Priority phone support (you skip the line)\n> - Parts coverage on your standard install components\n>\n> If you're the type who'd rather never think about any of it again, it tends to pay for itself. If you prefer handling things pay-as-you-go, that's completely fine too, and this email isn't a hard sell.\n>\n> Want me to run the numbers for your specific setup? Just reply \"math\" and I'll send them over.\n>\n>. Justin\n> CEO / ClearWave\n*(Note: product name omitted deliberately. Legacy \"Pro Ultra,\" \"Re-Ionator Pro Ultra,\" \"Hydronex\" and \"(not specified)\" entries in this list cannot be printed. The tenure line covers it cleanly.)*\n### 5. Send timing\n**Tuesday, 10:00 AM ET**. Mid-morning weekday, strong for considered B2C financial-decision reads.\n### 6. Expected performance\n- **Open: 40-45%.** Your list baseline is 42.4%. This subject is curiosity-driven and non-salesy (your prior \"referral reward\" and \"Discount Ends Today\" subjects cratered at 0.4-0.5% because they screamed PROMO; this one doesn't).\n- **Click/Reply: 4-7%.** The CTA is a low-friction reply (\"math\"), not a click, which sidesteps your 0.27% click problem entirely. Reply-based CTAs convert far higher for warm service customers.\n- **Conversion to Concierge: 3-6 enrollments** (3-6% of 100). At $99/mo that's ~$3,600-$7,100 ARR from one send.\n### 7. Source justification\nDraws from **CONCIERGE UPSELL CONTEXT** (the \"is this worth it for me / here's the math\" framing is lifted directly) and **JOBBER LIFECYCLE TRIGGERS** (conciergeUpsellCandidates, pre-filtered to the 13-24 mo window). Respects HARD RULE 1 (12-month floor) and RULE 2 (no legacy names).\n---"
-      },
-      {
-        "id": "email_2026-12-20_c2",
-        "type": "email_proposal",
-        "title": "Email Campaign · : Cold Lead Re-Engagement. \"Water News\" Reset",
-        "preview": "**Why this second:** 1,000 people, highest raw volume. These never reached quote stage and haven't heard from you in 60+ days. Lower per-head conversion than Concierge, but the sheer size plus a fresh-value angle makes it worth a single well-built send. Keeps it distinct from your existing 30-day quote sequence.\n### 1. Audience\n**Cold Subscribers**. 1,000 members (joined >60d, no engagement >60d, still subscribed)\n### 2. Subject line (+ alternates)\n- **Primary (news/curiosity):** Something changed with the water in your area\n- Alt (specific): A quick water update for [City] homeowners\n- Alt (pain): You signed up to learn about your water. Here's where things stand.\n- Alt (authority): What we're seeing in local water this year\n- Alt (curiosity): We owe you an update\n### 3. Preview text\nNo sales pitch. Just what's worth knowing about your water, plus one simple next step.\n### 4. Email body\n> Hi [First Name],\n>\n> A while back you reached out about your water, and then things went quiet on our end. That's on us. Let me reset and lead with something actually useful.\n>\n> Water quality in this region shifts more than most people realize. Source changes, seasonal treatment adjustments, aging pipes between the plant and your tap. What came out of your faucet last year isn't guaranteed to be what's coming out today.\n>\n> The honest truth is we can't tell you what's in your water from an email. Nobody can.\n>\n> So here's the one next step, no pressure attached: a **free water assessment**. We come out, test what's actually at your tap, and tell you straight. If everything looks good, we'll say so and leave you to it.\n>\n> Want one scheduled? Just reply and we'll find a time.\n>\n>. Justin\n> CEO / ClearWave\n### 5. Send timing\n**Thursday, 11:00 AM ET**. Later in the week performs well for re-engagement; avoids Mon/Tue inbox crush and competes less with Proposal 1's Tuesday send.\n### 6. Expected performance\n- **Open: 12-20%.** Far below your 42% list average because these are cold, disengaged contacts, not active clients. The \"we owe you an update\" / news angle is the strongest lever for re-opening a dead relationship.\n- **Click/Reply: 1-2%.** Reply-based CTA again avoids the click problem.\n- **Conversion to assessment: 8-20 booked assessments** (1-2% of 1,000). At your close rates, a handful of installs more than justifies one send. Also a **list-hygiene win**: non-openers can be sunset-tagged to protect sender reputation.\n### 7. Source justification\nDraws directly from **COLD LEAD RE-ENGAGEMENT** spec: (1) leads with NEW value / water news angle, (2) resets the relationship, (3) offers a **free water assessment** as the ONE next step (RULE 3a exact phrase used). Kept distinct from the 30-day quote follow-up sequence as instructed.\n---\n### Compliance check (both emails)\n- No em/en dashes in subjects, previews, or body (RULE 5). The \". Justin\" sign-off uses the mandated two-line format per RULE 4.\n- No legacy product names printed; tenure line used where system field is legacy or unspecified (RULE 2).\n- No review asks (RULE 3). Concierge pitched only to 13-24 mo segment (RULE 1).\n- No \"free water test\". \"free water assessment\" used exactly (RULE 3a).\n**Recommended split:** Run Proposal 1 Tuesday, Proposal 2 Thursday. Different audiences, no overlap, no fatigue.\n\n---\n\n*Generated by the Email Sub-Agent · idea sourcing per IDEA_SOURCING.md · sign-off rule: \"Justin / CEO / ClearWave\" two-line, no em dash prefix.*"
-      }
-    ],
-    "decisions": {
-      "email_2026-12-20_c1": {
-        "decision": "pending"
-      },
-      "email_2026-12-20_c2": {
-        "decision": "pending"
-      }
-    },
-    "last_brief_sent": "2026-12-20T11:30:09.952Z"
+    "date": "2026-12-21",
+    "items": [],
+    "decisions": {}
   },
   "approval_github": {
     "repo": "zangzabam/clearwave-approvals-state",
