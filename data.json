@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T11:22:02.859Z",
+  "generated_at": "2026-12-23T11:30:12.862Z",
   "overview": {
     "metrics": {
       "ltgp_cac": "2.3x",
@@ -77,8 +77,8 @@
       },
       {
         "name": "Morning Brief",
-        "last_run": "—",
-        "status": "Watch"
+        "last_run": "2026-12-23",
+        "status": "Good"
       },
       {
         "name": "Approval Watcher",
@@ -3323,8 +3323,29 @@
   },
   "approvals": {
     "date": "2026-12-23",
-    "items": [],
-    "decisions": {}
+    "items": [
+      {
+        "id": "email_2026-12-23_c1",
+        "type": "email_proposal",
+        "title": "Email Campaign · : Concierge \"Year 1.5 Math\" Campaign",
+        "preview": "**Why this one:** 100 candidates, already past year-1 service (they trust the service experience), and this is a warm, high-intent monetization play. Highest revenue-per-send of anything available this week.\n### 1. Campaign + Audience\n- **Name:** Concierge Year 1.5. \"Is it worth it for me?\"\n- **Audience:** Concierge upsell candidates (13-24 months post-install, not on Concierge) = **100 members**\n### 2. Subject Lines (60 char max)\n- **Primary:** The question we get at year 1.5 (29)\n- Alt (curiosity): Is Concierge actually worth it for you? (40)\n- Alt (specific): Here's the Concierge math, plainly (33)\n- Alt (pain): Tired of tracking your own filter swaps? (41)\n- Alt (authority): What we cover so you never think about it (42)\n### 3. Preview Text (90 char max)\nNo pressure. Just the honest math on whether $99/mo makes sense for your home. (75)\n### 4. Email Body\nHi [First Name],\nIt's been about 15 months since we installed your water system, and you've had your first annual service done. So now you've seen how we work.\nThat means you're right at the point where we get one honest question a lot: \"Is this Concierge thing actually worth it for me?\"\nHere's the plain math. Concierge is $99/mo. It covers your annual service, your filter swaps, priority phone support, and parts coverage on your standard install components. If you're currently doing pay-as-you-go or handling swaps yourself, add up what a year of that runs you. For most homes, the two land close, and Concierge means you never have to track a date or chase a part again.\nNo pressure either way. If you want the exact breakdown for your setup, just reply and we'll run your numbers.\nJustin\nCEO / ClearWave\n### 5. Send Timing\n**Tuesday, 10:00 AM ET** (mid-morning weekday, strongest B2C open window; avoids Monday inbox pileup).\n### 6. Expected Performance\n- **Open:** 45-50%. This is a small, warm, highly-engaged slice (not the whole 3,821 list), audience baseline open is 42.4%, and the subject is personal/non-promotional.\n- **Click/reply:** 3-6%. Reply-driven CTA (no link to click), so measure by replies. Far above the 0.27% list average because this is targeted and transactional, not a blast.\n- **Conversion:** 4-8 enrollments realistic (4-8% of 100). At $99/mo that's ~$4,750-$9,500 ARR from one send.\n### 7. Source Justification\nDraws from **Jobber Lifecycle Triggers → Concierge upsell candidates** (the pre-filtered 13-24mo list) and **Concierge Upsell Context** (pricing, \"year 1.5 question\" framing, \"not pushy / here's the math\" voice). Honors Hard Rule #1 (list is already past 12 months) and Rule #2 (blanket tenure line, no legacy names printed).\n---"
+      },
+      {
+        "id": "email_2026-12-23_c2",
+        "type": "email_proposal",
+        "title": "Email Campaign · : Cold Lead Re-Engagement. Water News Angle",
+        "preview": "**Why this one:** 1,000 untapped cold subscribers who never reached quote stage. Even a tiny re-activation rate feeds the top of the funnel. Highest raw-volume upside and it's fully distinct from Justin's existing quote follow-up sequence.\n### 1. Campaign + Audience\n- **Name:** Cold Lead Reset. \"What's in your water in 2026\"\n- **Audience:** Cold subscribers (>60d joined, >60d no engagement, still subscribed) = **1,000 members**\n### 2. Subject Lines (60 char max)\n- **Primary:** What changed in VA water this year (33)\n- Alt (curiosity): We never got you an answer (26)\n- Alt (authority): A 2026 water update for your area (33)\n- Alt (specific): Your free water assessment is still open (41)\n- Alt (pain): Hard water doesn't fix itself (30)\n### 3. Preview Text (90 char max)\nNew year, new water data. One simple next step if you want to know what's in yours. (82)\n### 4. Email Body\nHi [First Name],\nIt's been a while, and that's on us. You reached out a while back about your water and we never got you a clear answer. Let's fix that.\nWater quality across our region has shifted this year, from seasonal hardness swings to what's showing up in local testing. The short version: a lot of homes have more going on than the tap lets on.\nYou don't have to guess. The one simple next step is a free water assessment. We come out, test what's actually in your water, and tell you straight. No obligation, no pressure.\nIf you want yours scheduled, just reply with your city and we'll take it from there.\nJustin\nCEO / ClearWave\n### 5. Send Timing\n**Thursday, 11:00 AM ET** (separate day from Proposal 1 to protect sender reputation; Thursday late-morning performs well for re-engagement).\n### 6. Expected Performance\n- **Open:** 8-15%. These are dormant contacts, so expect well below the 42.4% list average. New-value subject (not \"still interested?\") should outperform the recent 0.4-0.5% disaster campaigns significantly.\n- **Click/reply:** 0.5-1.5%. Reply-driven, single clear CTA.\n- **Conversion:** 3-10 assessments booked realistically (0.3-1% of 1,000). Even the low end reactivates leads that were otherwise dead.\n- **Hygiene note:** This send will surface unengaged contacts. Recommend auto-suppressing non-openers after this campaign to protect deliverability.\n### 7. Source Justification\nDraws from **Cold Lead Re-Engagement (Mailchimp segment)** directive: (1) lead with NEW value / water news angle, (2) reset the relationship, (3) offer the free water assessment as the ONE next step. Uses the exact phrase \"free water assessment\" per Rule #3a (not \"water test\"). No review ask (Rule #3). No legacy product names (Rule #2, and these cold leads have no install anyway).\n---\n## Why only these two\nI skipped the 1-year annual service list (13 contacts) as a standalone send this week because it's low volume and operationally better handled by Jobber's service trigger. I skipped a referral-push email because the recent \"$1,300 referral reward\" blast opened at 0.5% with 0% clicks, so referral deserves a rethink (likely a 1:1 or SMS angle) rather than another list blast right now. These two give you the best warm-revenue play (Concierge) plus the best funnel-refill play (cold leads), on separate send days to protect deliverability.\n\n---\n\n*Generated by the Email Sub-Agent · idea sourcing per IDEA_SOURCING.md · sign-off rule: \"Justin / CEO / ClearWave\" two-line, no em dash prefix.*"
+      }
+    ],
+    "decisions": {
+      "email_2026-12-23_c1": {
+        "decision": "pending"
+      },
+      "email_2026-12-23_c2": {
+        "decision": "pending"
+      }
+    },
+    "last_brief_sent": "2026-12-23T11:30:03.627Z"
   },
   "approval_github": {
     "repo": "zangzabam/clearwave-approvals-state",
