@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:00:00.667Z",
+  "generated_at": "2026-12-29T11:51:46.791Z",
   "overview": {
     "metrics": {
       "ltgp_cac": "2.3x",
@@ -77,12 +77,12 @@
       },
       {
         "name": "Morning Brief",
-        "last_run": "—",
-        "status": "Watch"
+        "last_run": "2026-12-29",
+        "status": "Good"
       },
       {
         "name": "Approval Watcher",
-        "last_run": "2026-12-28",
+        "last_run": "2026-12-29",
         "status": "Good"
       },
       {
@@ -3323,8 +3323,29 @@
   },
   "approvals": {
     "date": "2026-12-29",
-    "items": [],
-    "decisions": {}
+    "items": [
+      {
+        "id": "email_2026-12-29_c1",
+        "type": "email_proposal",
+        "title": "Email Campaign · : Referral Push (30-60 Day Post-Install)",
+        "preview": "**Audience:** Referral push candidates (30-60 days post-install, satisfied). **30 contacts**\n**Why this one:** Highest-intent, warmest segment. These folks just got clean water and the \"new system glow\" is real. Small, targeted list = better deliverability than blasting 3,828. The one prior referral campaign to the full list (\"$1,300 referral reward\") cratered at 0.5% open because it went broad and stale. A fresh, small, personal send to recent installs should dramatically outperform.\n**1. Subject line (+ 4 alternates):**\n- Primary (specific): `Your water's dialed in. Quick ask, Kholoud.`\n- Curiosity: `The thing most people forget after install`\n- Pain: `Know anyone still fighting their water?`\n- Authority: `Why our best clients become our best referrals`\n- Specific/$: `$500 for a neighbor with bad water`\n**2. Preview text:**\n`A few weeks in with your new system. If a neighbor needs the same, there's $500 in it for you.`\n**3. Email body:**\n> Hi Kholoud,\n>\n> It's been about a month since we installed your ClearWave system, and by now the difference should be hard to ignore. Softer water, cleaner glasses, better everything.\n>\n> Here's the thing: the people who need us most are usually one conversation away from someone who already trusts us. That's you now.\n>\n> So the offer is simple. Refer a neighbor, friend, or family member. If they book a free water assessment but don't move forward, you get a $50 gift card. If they become a client, you get $500 cash. Refer more and it climbs: $750 for your 6th through 9th, $1,000 for your 10th and up in a calendar year.\n>\n> No pressure, no catch. Just reply with a name or have them mention you when they reach out.\n>\n> Enjoy the water.\n>\n> Justin\n> CEO / ClearWave\n*(Note: for the \"(not specified)\" contacts like Alejandra Perez, the tenure line becomes \"It's been about a month since we installed your ClearWave system.\" For named current-brand systems like Stephen Toboz's \"Crest + RO,\" I can name CLEARWAVE CREST. Legacy names like Dexter Locke's \"Reionator Pro Ultra\" get the blanket tenure line only.)*\n**5. Send timing:** Tuesday, 10:00 AM ET (post-morning-inbox-clear, pre-lunch).\n**6. Expected performance:**\n- Open: **48-55%** (small warm list, recent install, personalized subject; beats the 42.4% baseline because these aren't cold).\n- Click: N/A primary (reply-driven), but if a link is added, **2-4%**.\n- Conversion: **1-3 referral conversations** from 30 contacts is realistic; even one closed referral ($500) pays for the send many times over.\n**7. Source justification:** Draws from the **Referral push candidates (30-60 day post-install)** Jobber trigger and the **Referral Bonus Structure** source. Deliberately avoids the full-list blast pattern that failed in Mailchimp history.\n---"
+      },
+      {
+        "id": "email_2026-12-29_c2",
+        "type": "email_proposal",
+        "title": "Email Campaign · : Cold Lead Re-Engagement",
+        "preview": "**Audience:** Cold subscribers (>60d, no engagement, never reached quote). **1,000 contacts**\n**Why this one:** Biggest untapped volume, and it's distinct from Justin's existing quote follow-up sequence. These people raised a hand once and went quiet. A value-first reset (not \"still interested?\") is the right play. Even a modest re-engagement rate on 1,000 people seeds the funnel.\n**1. Subject line (+ 4 alternates):**\n- Primary (authority): `What's actually in your tap water this year`\n- Curiosity: `We never finished our conversation`\n- Pain: `Still not sure what's in your water?`\n- Specific: `One free water assessment. No sales pitch.`\n- News angle: `New water findings for your area`\n**2. Preview text:**\n`You reached out a while back. Here's something worth a fresh look (no strings).`\n**3. Email body:**\n> Hi [First Name],\n>\n> A while back you looked into your water with us, and then life happened. No worries. I wanted to reach back out with something useful instead of a nudge.\n>\n> Water quality in our region keeps shifting, and a lot of homeowners are surprised by what shows up once they actually look: hardness, iron, and contaminants that filtered pitchers never touch.\n>\n> So here's the one simple next step. We'll do a free water assessment at your home. We test what's actually coming out of your tap, explain it in plain language, and you decide where to go from there. No pressure to buy anything.\n>\n> If that sounds worth 30 minutes, just reply and we'll find a time.\n>\n> Justin\n> CEO / ClearWave\n**5. Send timing:** Wednesday, 11:00 AM ET (mid-week, mid-morning; avoids Monday overload and Friday drop-off).\n**6. Expected performance:**\n- Open: **18-28%**. These are cold (below the 42.4% warm-list average), but a fresh value angle and \"never finished our conversation\" curiosity hook should beat the ~0.4-0.5% open rates seen on recent stale broadcast sends. Those low numbers suggest list fatigue from generic blasts; this is a different approach.\n- Click/reply: **1-3%** re-engaging.\n- Conversion: **5-15 assessment requests** from 1,000 is a reasonable target; each is top-of-funnel pipeline that didn't exist before.\n**7. Source justification:** Draws directly from the **COLD LEAD RE-ENGAGEMENT** segment source and its three stated requirements: (1) lead with new value / water news angle, (2) reset the relationship, (3) offer a free water assessment as the one next step. Uses the exact approved offer phrase \"free water assessment.\"\n---\n### Compliance check on both drafts\n- No Concierge pitch (correct for these audiences; Concierge candidates are a separate 13-24 month list).\n- No review asks. Referral push only.\n- \"Free water assessment\" used exactly; never \"free water test.\"\n- No legacy product names printed. Tenure line used for unspecified/legacy; current brand names only where valid.\n- Two-line sign-off, no dash prefix, no \"Shoe\"/\"Team\"/full-name variant.\n- Zero em dashes or en dashes in any subject, preview, or body.\nWant me to build the per-contact merge variations for Proposal 1 (mapping each of the 30 to either a named current system, \"your ClearWave system,\" or the tenure-only line)?\n\n---\n\n*Generated by the Email Sub-Agent · idea sourcing per IDEA_SOURCING.md · sign-off rule: \"Justin / CEO / ClearWave\" two-line, no em dash prefix.*"
+      }
+    ],
+    "decisions": {
+      "email_2026-12-29_c1": {
+        "decision": "pending"
+      },
+      "email_2026-12-29_c2": {
+        "decision": "pending"
+      }
+    },
+    "last_brief_sent": "2026-12-29T11:51:33.109Z"
   },
   "approval_github": {
     "repo": "zangzabam/clearwave-approvals-state",
