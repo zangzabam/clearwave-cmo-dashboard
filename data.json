@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:50:54.740Z",
+  "generated_at": "2027-01-01T12:51:24.725Z",
   "overview": {
     "metrics": {
       "ltgp_cac": "2.3x",
@@ -77,8 +77,8 @@
       },
       {
         "name": "Morning Brief",
-        "last_run": "—",
-        "status": "Watch"
+        "last_run": "2027-01-01",
+        "status": "Good"
       },
       {
         "name": "Approval Watcher",
@@ -3377,7 +3377,8 @@
   "approvals": {
     "date": "2027-01-01",
     "items": [],
-    "decisions": {}
+    "decisions": {},
+    "last_brief_sent": "2027-01-01T12:50:53.618Z"
   },
   "approval_github": {
     "repo": "zangzabam/clearwave-approvals-state",
