@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:00:00.457Z",
+  "generated_at": "2027-01-01T12:50:54.740Z",
   "overview": {
     "metrics": {
       "ltgp_cac": "2.3x",
@@ -82,7 +82,7 @@
       },
       {
         "name": "Approval Watcher",
-        "last_run": "2026-12-31",
+        "last_run": "2027-01-01",
         "status": "Good"
       },
       {
