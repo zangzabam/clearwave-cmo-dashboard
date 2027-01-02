@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:00:29.705Z",
+  "generated_at": "2027-01-02T00:00:00.881Z",
   "overview": {
     "metrics": {
       "ltgp_cac": "2.3x",
@@ -28,7 +28,7 @@
       {
         "name": "Investor Metrics",
         "last_run": "2026-12-01",
-        "status": "Good"
+        "status": "Watch"
       },
       {
         "name": "Competitor Intel",
@@ -77,8 +77,8 @@
       },
       {
         "name": "Morning Brief",
-        "last_run": "2027-01-01",
-        "status": "Good"
+        "last_run": "—",
+        "status": "Watch"
       },
       {
         "name": "Approval Watcher",
@@ -3375,10 +3375,9 @@
     }
   },
   "approvals": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "items": [],
-    "decisions": {},
-    "last_brief_sent": "2027-01-01T12:50:53.618Z"
+    "decisions": {}
   },
   "approval_github": {
     "repo": "zangzabam/clearwave-approvals-state",
